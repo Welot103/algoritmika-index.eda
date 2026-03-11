@@ -1,0 +1,88 @@
+body {
+    font-family: "Roboto", sans-serif;
+}
+
+.header {
+    max-width: 1194px;
+    height: 58px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    padding: 10px 0;
+}
+
+.logo-image {
+    width: 128px;
+    height: 58px;
+}
+
+.search-form {
+    margin-left: 76px;
+    background: rgba(238, 238, 238, 0.71);
+    border-radius: 10px;
+    display: flex;
+    max-width: 620px;
+    flex-grow: 1;
+    position: relative;
+}
+
+.search-input {
+    background-color: transparent;
+    border: none;
+    width: 100%;
+    padding-left: 20.26px;
+    padding-top: 13px;
+    padding-bottom: 13px;
+}
+
+.search-button {
+    background-color: transparent;
+    border: none;
+    position: absolute;
+    right: 0;
+    height: 100%;
+    margin-right: 18px;
+    margin-left: 18px;
+    cursor: pointer;
+}
+
+
+.auth {
+    margin-left: auto;
+}
+
+.login {
+    background-color: #EBEBEB;
+    border-radius: 50px;
+    padding: 17px 30px;
+    display: block;
+    text-decoration: none;
+    font-size: 14px;
+    line-height: 16px;
+    color: black;
+}
+
+.shopping-card {
+    position: relative;
+    width: 49px;
+    height: 49px;
+    border-radius: 50%;
+    background-color: #F66A15;
+    margin-left: 31px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.shopping-counter {
+    position: absolute;
+    padding: 5px;
+    border-radius: 50%;
+    font-size: 8px;
+    line-height: 9px;
+    color: black;
+    background-color: #FFAF19;
+    display: block;
+    bottom: 0;
+    right: 0;
+}
